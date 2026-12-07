@@ -26,7 +26,7 @@
 
 html, body {
     width: 100vw;
-    height: 100vh;
+    height: 100dvh;
     background-color: black;
     background-image: radial-gradient(circle at left top, rgb(2, 5, 58), transparent 100%);
     background-repeat: no-repeat;
@@ -39,6 +39,7 @@ html, body {
 main {
     position: relative;
     z-index: 1;
+    margin: auto;
 }
 
 main::after {
@@ -116,13 +117,14 @@ form {
     text-indent: 5px;
 }
 
-input[type=password]:focus-within {
-    background-color: #88fcf8; /* Muda a cor da caixa roxa inteira quando você clica para digitar */
-}
+/* input[type=password]:focus-within {
+    background-color: #88fcf8; /* Muda a cor da caixa roxa inteira quando você clica para digitar 
+}*/
 
-input[type=email]:focus-within {
+/* input[type=email]:focus-within {
     background-color: #8ffcf8;
-}
+}  */
+
 
 #recuperacao {
     border: none;
@@ -212,6 +214,7 @@ svg {
     }
 }
 
+
 /* Tablets (768px até 992px) */
 @media screen and (min-width: 768px) and (max-width: 992px) {
 
@@ -277,6 +280,7 @@ svg {
     #imagem {
         width: 50%;
         height: auto;
+        border-radius:0px 10px 10px 0px;
     }
 
     input[type=email], input[type=password], .esd {
