@@ -144,7 +144,6 @@ form {
     align-items: center;
 }
 
-
 #sr {
    color: #04758b;
 }
@@ -235,7 +234,7 @@ svg {
         /*Poderia ser movimentado om float: left;*/
     }
 
-    input[type=email], input[type=password], .esd {
+    input[type=email], input[type=password], input[type=text], .esd {
         padding: 5px;
     }
 }
@@ -259,7 +258,7 @@ svg {
         border-radius:0px 10px 10px 0px;
     }
 
-    input[type=email], input[type=password], .esd {
+    input[type=email], input[type=password], input[type=text], .esd {
         padding: 5px;
     }
 
@@ -283,7 +282,7 @@ svg {
         border-radius:0px 10px 10px 0px;
     }
 
-    input[type=email], input[type=password], .esd {
+    input[type=email], input[type=password], input[type=text], .esd {
         padding: 5px;
     }
 
